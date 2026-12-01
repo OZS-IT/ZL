@@ -1,261 +1,291 @@
 Surname;First name;City;Class;Time;Pl;Points;ZL1;ZL2;ZL3;ZL4;ZL5;ZL6;ZL7;ZL8;ZL9;ZL10;Sum;Average
-Kölner;Blaž;OK Komenda;A;;;;1171;1150;1134;1132;;1103;1110;1109;;;5697;1139
-Shcheglov;Oleg;SpaceHub;A;0:55:02;4;1190;;-;1096;1210;;1085;1107;;;1190;5688;1138
-Kölner;Anze;OK Komenda;A;;;;1099;;1139;1072;;;1133;1130;;;5573;1115
-Gavrilov;Igor;OK Komenda;A;;;;998;1198;1104;1076;1121;;;;1004;;5503;1101
-Flerin Drevenšek;Mojca;Kamniški OK;A;;;;;1238;1097;;1062;;;1044;925;;5366;1073
-Skripko;Aleksei;OK Komenda;A;;;;;981;792;897;1149;986;;;;;4805;961
-Škarabot;Miha;OK Polaris;A;;;;;800;776;1040;957;;;838;;;4411;882
-Churkin;Sergey;OK Komenda;A;;;;;1099;;1023;1082;866;;;;;4070;1018
-Kölner;Brina;OK Komenda;A;;;;;1172;979;914;;;;1004;;;4069;1017
-Markulincic;Predrag;OK Medjimurje;A;;;;;;;;;1042;868;1132;984;;4026;1006
-Malus;Ožbej;OK Komenda;A;;;;;1298;1206;;975;;;;;;3479;1160
-Petrovič;Dušan;OK Polaris;A;;;;;1080;;925;1062;;;;;;3067;1022
-Stepanova;Anna;SpaceHub;A;1:18:19;11;558;;954;784;648;;;;;;558;2944;736
-Jurican;Ema;OK Varaždin;A;;;;;;;;;786;564;832;681;;2863;716
-Eržen;Boris;OK Polaris;A;1:10:37;9;767;;;;;814;500;672;;;767;2753;688
-Eržen;Nika;OK Azimut;A;;;;;;859;;929;;;935;;;2723;908
-Obid;Neža;OK Azimut;A;;;;;;;724;978;949;;;;;2651;884
-Seljak;Luka;OK Komenda;A;;;;;1365;;;1243;;;;;;2608;1304
-Jurican;Vedran;OK Varaždin;A;;;;;;;;;470;714;712;604;;2500;625
-Lesjak;Jakov;OK Japetić;A;;;;;;;;;;;1412;1075;;2487;1244
-Sedej;David;OK Azimut;A;1:08:53;8;814;;916;;;;701;;;;814;2431;810
-Pogacar;Ana Pia;OK Komenda;A;;;;;;809;;763;858;;;;;2430;810
-Vujanić;Josip;OK Japetić;A;;;;;;;;;;;1297;1082;;2379;1190
-Vujanić;Filip;OK Japetić;A;;;;;;;;;;;1176;1071;;2247;1124
-Bogovic;Vid;OK Brežice;A;;;;;;;;;1039;;1151;;;2190;1095
-Eržen;Valentin;OK Azimut;A;;;;;;577;;932;;;610;;;2119;706
-Levstafiev;Oleksandr;ind.;A;;;;;;;;1049;;1017;;;;2066;1033
-Malus;Franc;OK Komenda;A;;;;;916;568;;578;;;;;;2062;687
-Bačnar;Janko;OK Azimut;A;1:00:57;5;1029;;;962;;;;;;;1029;1991;996
-Dudic;Marko;OK Slovenj Gradec;A;;;;;1103;;;871;;;;;;1974;987
-Zupan;Gregor;OK Komenda;A;;;;;;937;;;1032;;;;;1969;984
-Pongrac;Branimir;OK Japetić;A;;;;;;;;;;;1057;849;;1906;953
-Burič;Uroš;RJZ Velenje;A;;;;;;;;;;915;;903;;1818;909
-Zupan;Tilen;OK Komenda;A;;;;;;;;906;854;;;;;1760;880
-Raj;Lili Ivana;OK Slovenj Gradec;A;;;;985;;;;767;;;;;;1752;876
-Bratuša;Kristijan;Mariborski OK;A;;;;;;;451;;;631;;658;;1740;580
-Obid;Marko;OK Azimut;A;;;;;;;;985;711;;;;;1696;848
-Raj;Grega;OK Slovenj Gradec;A;;;;;;;;763;;;;793;;1556;778
-Bratuša;Matija;Mariborski OK;A;;;;;;;-;;;652;;786;;1438;719
-Tot;Nikola;OK Japetić;A;;;;;;;;;;;808;607;;1415;708
-Babic;Silvo;OK Komenda;A;;;;;-;720;;421;244;;;;;1385;462
-Bogataj;Rok;OK Azimut;A;0:48:48;1;1360;;;;;;;;;;1360;1360;1360
-Lesjak;Karlo;OK Japetić;A;;;;;;;;;;;787;561;;1348;674
-Pribaković Borštnik;Ana;OK Tivoli;A;;;;;;;;670;;;642;;;1312;656
-Slapnicar;Anja;Rod Jezerski zmaj Velenje;A;;;;;;461;;842;;;;;;1303;652
-Razum;Matija;OK Japetić;A;;;;;;;;;;;1268;;;1268;1268
-Hvala;Gregor;OK Azimut;A;0:52:12;2;1267;;;;;;;;;;1267;1267;1267
-Hadalin;Jošt;OK Azimut;A;0:52:44;3;1253;;;;;;;;;;1253;1253;1253
-Tušar;Peter;OK Azimut;A;;;;;;1230;;;;;;;;1230;1230
-Jantar;Sonja;OK Japetić;A;;;;;;;;;;;573;632;;1205;602
-Seljak;Jaka;OK Komenda;A;;;;;1200;;;;;;;;;1200;1200
-Andrejc;Žiga;OK Slovenj Gradec;A;;;;1169;;;;;;;;;;1169;1169
-Smole;Dušan;OK Polaris;A;;;;;;;370;696;;-;;;;1066;533
-Cesar;Jaka;OK Slovenj Gradec;A;;;;1055;;;;;;;;;;1055;1055
-Andrejc;Klemen;OK Slovenj Gradec;A;;;;995;;;;;;;;;;995;995
-Jevševar;Bojan;OK Brežice;A;;;;;;;;;;;988;;;988;988
-Allwinger;Herwig;Mariborski OK;A;;;;;;;;;;973;;;;973;973
-Renner;Axel;OLC Graz;A;;;;;;;;;;;;963;;963;963
-Schmalhardt;Matthias;OC Fuerstenfeld;A;;;;;;;;;;;;960;;960;960
-Renner;Wilfried;Olc graz;A;;;;;;;;;;;;955;;955;955
-Delić;Petar;Ok Japetić;A;;;;;;;;;;;;942;;942;942
-Peternelj;Drago;ind.;A;1:05:58;6;893;;;;;;;;;;893;893;893
-Ievstafiev;Oleksandr;Individual  No club;A;;;;;;887;;;;;;;;887;887
-Lapanja;Robert;ind.;A;1:06:35;7;876;;;;;;;;;;876;876;876
-Ficur;Maurizio;OK Komenda;A;;;;;859;;;;;;;;;859;859
-Cankar;Uroš;OK Azimut;A;;;;856;;;;;;;;;;856;856
-Raj;Nastja;OK Slovenj Gradec;A;;;;831;;;;;;;;;;831;831
-Sedej;Matej;OK Azimut;A;;;;;;;;;818;;;;;818;818
-Cerne;Aljaž;OK Tivoli;A;;;;;-;;;811;;;;;;811;811
-Stamičar;Mihovil;ind.;A;;;;;;;;;;;798;;;798;798
-Šoster;Katka;OK Slovenj Gradec;A;;;;789;;;;;;;;;;789;789
-Balažic;Petja;OK Slovenj Gradec;A;;;;787;;;;;;;;;;787;787
-Pust;Tomaž;OK Komenda;A;;;;;;;;754;;;;;;754;754
-Ravnikar;Andraž;OK Polaris;A;;;;;754;;;;;;;;;754;754
-Gantar;Kristjan;OK Azimut;A;1:11:23;10;746;;;;;;;;;;746;746;746
-Foski;Valtèr;OK Polaris;A;;;;;;;;736;;;;;;736;736
-Andrejc;Miša;OK Slovenj Gradec;A;;;;733;;;;;;;;;;733;733
-Andrejc;David;OK Slovenj Gradec;A;;;;722;;;;;;;;;;722;722
-Trummer;Herfried;OC Fürstenfeld;A;;;;;;;;;;;;718;;718;718
-Arnuš;Matej;ind.;A;;;;;;;;713;;;;;;713;713
-Smolè;Dušan;OK Polaris;A;;;;;;390;;;312;;;;;702;351
-Ficur;Mauricio;OK Komenda;A;;;;;;;;691;;;;;;691;691
-Bratuša;Vid;Mariborski OK;A;;;;;;;;;;683;;;;683;683
-Pust;Toma;OK Komenda;A;;;;;;;;;;;;618;;618;618
-Tkalec;Vladimir;OK Medimurje;A;;;;;;;;;;;;610;;610;610
-Proske;Herwig;OC Fürstenfeld;A;;;;;;;;;;;;580;;580;580
-Kenda;Klemen;OK 46;A;;;;561;;;;;;;;;;561;561
-Hribar;Anica;OK Brežice;A;;;;;;;;;;;521;;;521;521
-Greiner;Markus;Suso;A;;;;;;;;;;;;519;;519;519
-Borštnik;Aleš;OK Tivoli;A;;;;;;;;;;;504;;;504;504
-Ferenc;Aleš;OK Tivoli;A;;;;;;;;;;488;;;;488;488
-Mlakar;Robi;OK Azimut;A;1:22:31;12;443;;;;;-;;;;;443;443;443
-Sirše;Marko;Ok rjz;A;;;;;;;;;;;;431;;431;431
-Glinšek;Gašper;OKRJZ;A;;;;;;;;;;;;408;;408;408
-Sušnik;Rok;OK Azimut;A;;;;292;;;;;;;;;;292;292
-Kmetec;Barbara;Kamniški OK;B;;;;318;191;;;313;268;266;270;308;;1477;295
-Zavašnik;Nika;OK Komenda;B;;;;;186;148;265;263;289;227;;318;;1362;272
-Uštar;Jure;OK Komenda;B;;;;;168;;328;202;271;236;283;;;1320;264
-Hacin Kölner;Irena;OK Komenda;B;;;;302;150;163;212;;221;198;230;;;1163;233
-Kalan Uštar;Katja;OK Komenda;B;1:41:53;7;171;;116;140;206;191;233;176;-;241;171;1047;209
-Sedej;Rok;OK Azimut;B;0:56:08;1;324;;218;;;;357;;;;324;899;300
-Slapnicar;Anja;Rod Jezerski zmaj Velenje;B;;;;;195;;286;;;363;;;;844;281
-Malus;Drejc;OK Komenda;B;;;;;255;324;;247;;;;;;826;275
-Bratuša;Jurij;Mariborski OK;B;;;;;;;149;;;295;;367;;811;270
-Bončina;Igor;OK Slovenske Konjice;B;;;;;;;271;;;279;;247;;797;266
-Plavčak;Ana;ŠOK;B;;;;;;;;244;275;212;;;;731;244
-Zupan;Romana;OK Komenda;B;;;;;129;124;;207;249;;;;;709;177
-Škafar;Ema;MOK Pohorje;B;;;;;;;;;322;;;382;;704;352
-Obid;Maja;OK Azimut;B;2:06:33;8;136;;;;140;177;203;;;;136;656;164
-Frankovič;Lenart;Rod Jezerski zmaj Velenje;B;;;;;;;322;;;306;;;;628;314
-Berkenjačevič;Marko;Rod Jezerski zmaj Velenje;B;;;;;;;303;;;300;;;;603;302
-Glinšek;Gašper;Rod Jezerski zmaj Velenje;B;;;;;;;226;;;337;;;;563;282
-Jarc;Ajda;OK Komenda;B;;;;;251;-;;307;;;;;;558;279
-Škafar;Gregor;MOK Pohorje;B;;;;;;;;;210;;;343;;553;276
-Jarc;Val;OK Komenda;B;;;;;-;238;;257;;;;;;495;248
-Zupan;Aleš;OK Polaris;B;;;;;;;;224;255;;;;;479;240
-Mlakar;Špela;OK Azimut;B;1:01:13;3;293;;;;;162;;;;;293;455;228
-Herwig;Allwinger;MOK Pohorje;B;;;;;;;;;;;;420;;420;420
-Kmetec;Tanja;Kamniški OK;B;;;;;;;;;131;144;;129;;404;135
-Pavlič;Gregor;OK Azimut;B;;;;;;;;375;;;;;;375;375
-Gulin;Martin Rafael;RJZ Velenje;B;;;;;;;;;;372;;;;372;372
-Kradischnig;Günter;OLC Graz;B;;;;;;;;;;;;370;;370;370
-Žakelj;Borut;Taborniki;B;;;;;;;;363;;;;;;363;363
-Kostelac;Uroš;OK Komenda;B;;;;;;;;354;;;;;;354;354
-Kölner;Anže;OK Komenda;B;;;;;348;;;;;;;;;348;348
-Jarc;Andrej;OK Komenda;B;;;;;;;;348;;;;;;348;348
-Janežic;Luka;ind.;B;;;;;;;;;346;;;;;346;346
-Kenda;Klemen;OK 46;B;;;;;;;342;;;;;;;342;342
-Jarc;Tina;OK Komenda;B;;;;;;;;335;;;;;;335;335
-Balazic;Petja;OK Slovenj Gradec;B;;;;;;;;;;;;335;;335;335
-Pust;Tomaž;OK Komenda;B;;;;;;;;;333;;;;;333;333
-Šumečki;Janez;ind.;B;;;;;;;;;;149;;179;;328;164
-Flerin Drevenšek;Suzana;Kamniški OK;B;;;;;;;;;;;;327;;327;327
-Lenart;Vilina;OK Slovenj Gradec;B;;;;;;;;;;;;324;;324;324
-Korelc;Andrej;OK Komenda;B;;;;;;;;88;228;;;;;316;158
-Bizjak;Julija;OK Azimut;B;0:57:12;2;315;;;;;;;;;;315;315;315
-Tubin;Damir;OK Jelen;B;;;;;;;;;;;315;;;315;315
-Kos;Virgil Kos;ind.;B;;;;;;;314;;;;;;;314;314
-Raj;Nastja;OK Slovenj Gradec;B;;;;;;;;;;;;313;;313;313
-Jarc;Martina;OK Komenda;B;;;;;;;;;313;;;;;313;313
-Andrejc;Aljoša;OK Slovenj Gradec;B;;;;310;;;;;;;;;;310;310
-Tergusek;Klaua;LTV koeflach;B;;;;;;;;;;;;305;;305;305
-Sportvogl;Glatz Ewald;OLC Graz;B;;;;;;;;;;;;301;;301;301
-Glatz;Sylvia;Olc Graz;B;;;;;;;;;;;;297;;297;297
-Cimerman;Andrej;OK Polaris;B;;;;;;;294;;;;;;;294;294
-Lerchegger;Helmut;Leibnitzer ac;B;;;;;;;;;;;;290;;290;290
-Sedej;Vlado;OK Azimut;B;1:29:49;6;196;;94;;;;;;;;196;290;145
-Hartinger;Sepp;LAC;B;;;;;;;;;;;;286;;286;286
-Leonhardt;Kristian;Ocff;B;;;;;;;;;;;;281;;281;281
-Zupan;Gregor;OK Komenda;B;;;;;;;;278;;;;;;278;278
-Greiner Löschnigg;Irene;SUSO;B;;;;;;;;;;;;277;;277;277
-Gantar;Damjana;OK Azimut;B;1:04:26;4;276;;;;;;;;;;276;276;276
-;gerhardjobstl;Olc;B;;;;;;;;;;;;273;;273;273
-Rožič;Luka;OK Slovenj Gradec;B;;;;260;;;;;;;;;;260;260
-Rebernak;Eva;MOK Pohorje;B;;;;;;;;;;;;256;;256;256
-Andrejc;Lenart;OK Slovenj Gradec;B;;;;255;;;;;;;;;;255;255
-Krejan;Anže;RJZ Velenje;B;;;;;;;;;;255;;;;255;255
-Grmovšek;Andrej;MOK Pohorje;B;;;;;;;;;;;;252;;252;252
-Sirše;Marko;RJZ Velenje;B;;;;;;;;;;251;;;;251;251
-Fink;Carsten;Suso;B;;;;;;;;;;;;238;;238;238
-Pogačar Kostelac;Anja;OK Komenda;B;;;;;;;;237;;;;;;237;237
-Asseg;Sophia;Lac;B;;;;;;;;;;;;234;;234;234
-Nesitka;Doris;Suso;B;;;;;;;;;;;;228;;228;228
-Gregorin;Žiga;RJZ Velenje;B;;;;;;;;;;223;;;;223;223
-Tandl;Johann;Suso;B;;;;;;;;;;;;223;;223;223
-Allwinger;Tunde;Mariborski OK;B;;;;;;;;;;216;;;;216;216
-Žakelj;Rebeka;Taborniki;B;;;;;;;;216;;;;;;216;216
-Tandl;Renate;SUSO;B;;;;;;;;;;;;215;;215;215
-Malus;Marta;OK Komenda;B;;;;;104;109;;-;;;;;;213;106
-Sandalj;Rafael;OK Japetić;B;;;;;;;;;;;-;210;;210;210
-Ertl;Matija;MOK Pohorje;B;;;;;;;;;;;;202;;202;202
-Sedej;Matej;OK Azimut;B;1:29:07;5;201;;;;;;;;;;201;201;201
-Bončina;Abigael Vanessa;OK Komenda;B;;;;;;;;;;191;;;;191;191
-Majcen;Jure;RJZ Velenje;B;;;;;;;;;;186;;;;186;186
-Sportvogl;Tilen;ind.;B;;;;;;;;;;;;176;;176;176
-Cankar;Tinkara;ŠOK;B;;;;175;;;;;;;;;;175;175
-Obid;Anže;OK Azimut;B;;;;;;;;173;;;;;;173;173
-Tandl;Nora;Suso;B;;;;;;;;;;;;171;;171;171
-Foski;Mojca;OK Polaris;B;;;;;;;;169;;;;;;169;169
-Jurican;Nika;OK Varaždin;B;;;;;;;;;167;;;;;167;167
-Ostervuh;Lara;RJZ Velenje;B;;;;;;;;;;163;;;;163;163
-Grmovšek;Tanja;MOK Pohorje;B;;;;;;;;;;;;160;;160;160
-Fajdiga;Anže;OK Komenda;B;;;;;;;;;160;;;;;160;160
-Bratuša;Alenka;Mariborski OK;B;;;;;;;;;;158;;;;158;158
-Gertraud;Leonhardt;Ocff;B;;;;;;;;;;;;155;;155;155
-Lautar;Leon;Individual  No club;B;;;;;;152;;;;;;;;152;152
-Kurent;Izidor;MOK Pohorje;B;;;;;;;;;;;;150;;150;150
-Januš Kurent;Larisa;MOK Pohorje;B;;;;;;;;;;;;144;;144;144
-Sèdèj;Vlado;OK Azimut;B;;;;;;;;143;;;;;;143;143
-Tot;Tea;OK Japetić;B;;;;;;;;;;;136;;;136;136
-Stevanovic Perme;Tanja;OK Komenda;B;;;;;126;;;;;;;;;126;126
-Čebul;Mojca;RJZ Velenje;B;;;;;;;;;;126;;;;126;126
-Fabek;Branka;OK Japetić;B;;;;;;;;;;;-;124;;124;124
-Mocnik;Petra;OK Komenda;B;;;;;122;;;;;;;;;122;122
-Boyadzhiev;Ivan;MOK Pohorje;B;;;;;;;;;;;;121;;121;121
-Sedej;Katarina;OK Azimut;B;;;;;97;;;;;;;;;97;97
-Pavlič;Zdenko;aŠz  ssd gaja;B;;;;;;;;96;;;;;;96;96
-Shcheglova;Evgenija;SpaceHub;B;mp;;;;;;;;;;;;-;0;0
-Knavs;Urban;OK Komenda;C;;;;;;;105;79;100;72;;;;356;89
-Bacnar Tušar;Aljoša;OK Azimut;C;0:14:30;1;108;;;107;;;;;;;108;215;108
-Jarc;Neža;OK Komenda;C;;;;;;87;;110;;;;;;197;98
-Bončina;Vianez;OK Slovenske Konjice;C;;;;;;;75;;;46;;76;;197;66
-Bacnar Tušar;Nace;OK Azimut;C;0:18:43;2;84;;;82;;;;;;;84;166;83
-Zupan;Lara;OK Komenda;C;;;;;;46;;66;54;;;;;166;55
-Zajec;Oskar;OK Slovenj Gradec;C;;;;99;;;;55;;;;;;154;77
-Eržen;Izabela;ŠOK;C;;;;;;;;58;34;52;;;;144;48
-Sedej;Žiga;OK Azimut;C;0:28:02;5;56;;;;;;76;;;;56;132;66
-Antonija Raj;Ida;OK Slovenj Gradec;C;;;;111;;;;;;;;;;111;111
-Pinter;Tilen;RJZ Velenje;C;;;;;;;;;;109;;;;109;109
-Grmovšek;Tara;MOK Pohorje;C;;;;;;;;;;;;109;;109;109
-Škafar;Andraž;MOK Pohorje;C;;;;;;;;;109;;;;;109;109
-Markovič;Inga;OK Slovenj Gradec;C;;;;108;;;;;;;;;;108;108
-Novak;Anja;RJZ Velenje;C;;;;;;;;;;107;;;;107;107
-Tot;Erik;OK Japetić;C;;;;;;;;;;;106;;;106;106
-Skočić;Oliver;OK Vihor;C;;;;;;;;;;;100;;;100;100
-Juričan;Nika;OK Varaždin;C;;;;;;;;;;99;;;;99;99
-Bijelić;Jakov;OK Jelen;C;;;;;;;;;;;96;;;96;96
-Žurbi;Tadej;ind.;C;;;;;;;;91;;;;;;91;91
-Tot;Luka;OK Japetić;C;;;;;;;;;;;91;;;91;91
-Kos;Mojzes;ind.;C;;;;;;;88;;;;;;;88;88
-Čaušević;Ema;RJZ Velenje;C;;;;;;;;;;88;;;;88;88
-;Urban Knavs;OK Komenda;C;;;;;;;;;;;;87;;87;87
-Jančič;Neja;RJZ Velenje;C;;;;;;;;;;84;;;;84;84
-Lautar;Brina;Individual  No club;C;;;;;;83;;;;;;;;83;83
-Skarlovnik;Zarja;OK Slovenj Gradec;C;;;;81;;;;;;;;;;81;81
-Tuende;Allwinger;MOK Pohorje;C;;;;;;;;;;;;80;;80;80
-Kurtanjek;Lan;OK Azimut;C;0:19:51;3;79;;;;;;;;;;79;79;79
-Zajc Mlakar;Vesna;OK Azimut;C;;;;;;;;76;;;;;;76;76
-Janšek Vodovnik;Gal;OK Slovenj Gradec;C;;;;76;;;;;;;;;;76;76
-Šude;Jakob;ind.;C;;;;;;;;;72;;;;;72;72
-Jancic;Klemen;Mok Pohorje;C;;;;;;;;;;;;71;;71;71
-Šude;Kaja;ind.;C;;;;;;;;;70;;;;;70;70
-Bodlaj;Primoz;ind.;C;;;;;;;;;68;;;;;68;68
-Poljanšek;Sara;OK Azimut;C;0:23:48;4;66;;;;;;;;;;66;66;66
-Kovačič;Jaroslav;ind.;C;;;;;;;;;;;65;;;65;65
-Plevnik;Petra;OK Jelen;C;;;;;;;;;;;63;;;63;63
-Raj;Ida Antonija;OK Slovenj Gradec;C;;;;;;;;;;;;62;;62;62
-Čebul;Gašper;OK Komenda;C;;;;;;;;62;;;;;;62;62
-Krebs;Rebeka;RJZ Velenje;C;;;;;;;;;;60;;;;60;60
-Firm;Ela;OK Komenda;C;;;;;;;;;54;;;;;54;54
-Rožič;Jaka;OK Slovenj Gradec;C;;;;53;;;;;;;;;;53;53
-Asseg;Simone;Lac;C;;;;;;;;;;;;52;;52;52
-Kostelac;Ela;OK Komenda;C;;;;;;;;52;;;;;;52;52
-Kostelac;Ula;OK Komenda;C;;;;;;;;49;;;;;;49;49
-;Poldek;OK Slovenj Gradec;C;;;;49;;;;;;;;;;49;49
-Karlovšek;Žiga;ind.;C;;;;;;;47;;;;;;;47;47
-Pavlica;Valentina;PD Ajdov  ina;C;0:33:40;6;46;;;;;;;;;;46;46;46
-Karlovšek;Lovro;ind.;C;;;;;;;46;;;;;;;46;46
-Sportvogl;Pilger;Olc graz;C;;;;;;;;;;;;45;;45;45
-Cankar;Maja;ŠOK;C;;;;44;;;;;;;;;;44;44
-Božič;Rok;ind.;C;0:35:00;7;43;;;;;;;;;;43;43;43
-Zajec;Bor;OK Slovenj Gradec;C;;;;42;;;;;;;;;;42;42
-Zajec;Špela;OK Slovenj Gradec;C;;;;41;;;;;;;;;;41;41
-Lautar;Nika;Individual  No club;C;;;;;;40;;;;;;;;40;40
-Majnik;Maruša;ind.;C;0:48:48;8;31;;;;;;;;;;31;31;31
-Škafar;Ana;MOK Pohorje;C;;;;;;;;;;;;31;;31;31
-Bodlaj;Izabela;Individual  No club;C;;;;;;29;;;;;;;;29;29
-Cankar;Teodor;ŠOK;C;;;;21;;;;;;;;;;21;21
-Pavlica;Štefan;PD Ajdov  ina;C;mp;;;;;;;;;;;;-;0;0
-Pavlica;Izidor;PD Ajdov  ina;C;mp;;;;;;;;;;;;-;0;0
+Seljak;Luka;OK Komenda;A;0:38:03;1;1326;1609;;1093;1331;;1405;;1241;;1326;6912;1382
+Gavrilov;Igor;OK Komenda;A;0:42:10;4;1225;;;1017;;1234;1088;1140;1023;1157;1225;5844;1169
+Kölner;Anže;OK Komenda;A;0:44:05;8;1177;;;956;;;1219;;1195;1245;1177;5792;1158
+Kölner;Brina;OK Komenda;A;0:43:05;6;1202;;;926;;;1226;;1170;1110;1202;5634;1127
+Kölner;Blaž;OK Komenda;A;0:49:06;16;1053;1088;;963;;;955;;1097;-;1053;5156;1031
+Zupan;Tilen;OK Komenda;A;0:50:35;17;1016;;;;;970;931;750;969;942;1016;4828;966
+Skripko;Aleksei;OK Komenda;A;;;;1218;;1096;;1242;1138;;;;;4694;1174
+Flerin Drevenšek;Mojca;Kamniški OK;A;0:47:49;13;1085;;;;;1093;1111;;;1086;1085;4375;1094
+Allwinger;Herwig;MOK Pohorje;A;0:58:35;24;818;;;1023;;;;789;841;749;818;4220;844
+Ievstafiev;Oleksandr;ind.;A;;;;;;1061;;;1066;;945;1044;;4116;1029
+Churkin;Sergey;OK Komenda;A;;;;;;812;;;1004;;1050;942;;3808;952
+Tušar;Peter;OK Azimut;A;0:44:06;9;1177;;;;1224;;;;1274;;1177;3675;1225
+Eržen;Nika;OK Azimut;A;0:59:49;27;788;;;902;;1010;;;955;;788;3655;914
+Turk;Nejc;OK Komenda;A;0:42:56;5;1206;;;;;;1115;;981;;1206;3302;1101
+Kremžar;Tomaž;OK Komenda;A;;;;;;;;943;999;;;1041;;2983;994
+Ficur;Maurizio;OK Komenda;A;;;;;;;;;963;;956;1049;;2968;989
+Dudic;Marko;OK Slovenj Gradec;A;0:55:42;22;890;;;;;1122;922;;;;890;2934;978
+Stepanova;Anna;SpaceHub;A;;;;;;953;;683;702;;553;;;2891;723
+Pribaković Borštnik;Ana;OK Tivoli;A;1:07:24;32;600;;;;;823;758;;624;;600;2805;701
+Bratuša;Kristijan;MOK Pohorje;A;0:58:05;23;831;;;;;907;;907;;;831;2645;882
+Škarabot;Miha;OK Polaris;A;0:54:53;21;910;;;;;648;873;;-;;910;2431;810
+Renner;Axel;OLC Graz;A;0:46:11;12;1125;;;;;;;1207;;;1125;2332;1166
+Renner;Wilfried;OLC Graz;A;0:48:03;14;1079;;;;;;;1194;;;1079;2273;1136
+Husag;David;MOK Pohorje;A;0:44:53;10;1157;;;;;;;1097;;;1157;2254;1127
+Obid;Neža;OK Azimut;A;0:48:06;15;1078;;;;;;;;;1145;1078;2223;1112
+Eržen;Valentin;OK Azimut;A;1:03:41;29;692;;;622;;855;;;;;692;2169;723
+Bačnar;Janko;OK Azimut;A;;;;;;966;1098;;;;;;;2064;1032
+Slapnicar;Anja;OK Rod Jezerski zmaj Velenje;A;;;;;;388;;694;;;;861;;1943;648
+Malus;Franc;OK Komenda;A;;;;1089;;-;;;631;;;;;1720;860
+Gantar;Lara;OK Azimut;A;0:59:06;25;805;;;;;;;;903;;805;1708;854
+Hribar;Andraž;OK Brežice;A;;;;1570;;;;;;;;;;1570;1570
+Štanfel;Matjaž;OK Azimut;A;;;;1569;;;;;;;;;;1569;1569
+Pust;Tomaž;OK Komenda;A;;;;;;;;;783;;770;;;1553;776
+Pobega;Davor;OK Tivoli;A;;;;32;;;;;739;;714;;;1485;495
+Obid;Marko;OK Azimut;A;1:06:06;31;632;;;;-;810;;;;;632;1442;721
+Bogataj;Mark;OK Azimut;A;;;;;;;1383;;;;;;;1383;1383
+Bizjak;Božo;OK Azimut;A;;;;;;;1301;;;;-;;;1301;1301
+Bogataj;Rok;OK Azimut;A;;;;;;;1295;;;;;;;1295;1295
+Marko;Christian;STOLV;A;0:40:27;2;1267;;;;;;;;;;1267;1267;1267
+Vujanic;Josip;OK Japetic;A;0:40:58;3;1254;;;;;;;;;;1254;1254;1254
+Zorman;Jernej;OK Komenda;A;;;;;;;;;;;;1253;;1253;1253
+Tratnik;Luka;OK Azimut;A;;;;;;;;;;;1207;;;1207;1207
+Bogovic;Vid;OK Brežice;A;;;;1191;;;;;;;;;;1191;1191
+Greiner;Moritz;OC F rstenfeld;A;0:43:48;7;1184;;;;;;;;;;1184;1184;1184
+Kracun;Rajko;Kamniški OK;A;;;;1167;;;;;;;;;;1167;1167
+Knafelj;Tajda;OK Azimut;A;;;;1151;;;;;;;;;;1151;1151
+Jazbar;Jožko;OK Azimut;A;;;;;;;1150;;;;;;;1150;1150
+Kurtanjek;Lovro;OK Azimut;A;;;;;;;1145;;;;;;;1145;1145
+Prutsch;Joel;STOLV;A;0:45:44;11;1136;;;;;;;;;;1136;1136;1136
+Chiavalon;Antonio;Dobra Kapljica;A;;;;1122;;;;;;;;;;1122;1122
+Čufer;Stanko;PD Ajdovščina;A;;;;;;497;618;;;;;;;1115;558
+Bratuša;Matija;ind.;A;;;;;;;;1035;;;;;;1035;1035
+Frankovic;Lenart;OK Rod Jezerski zmaj Velenje;A;;;;;;;;;;;;1014;;1014;1014
+Poljanšek;Aleš;OK Azimut;A;;;;;;;1010;;;;;;;1010;1010
+Lapanja;Robert;OK Azimut;A;;;;;;;1003;;;;;;;1003;1003
+Markulincic;Predrag;OK Medjimurje;A;0:51:19;18;998;;;;;;;;;;998;998;998
+Delic;Petar;OK Japetic;A;0:51:25;19;996;;;;;;;;;;996;996;996
+Uštar;Jure;OK Komenda;A;;;;;;;984;;;;;;;984;984
+Andrejc;Žiga;OK Slovenj Gradec;A;;;;;972;;;;;;;;;972;972
+Eržen;Nea;OK Azimut;A;0:53:19;20;949;;;-;;;;;;;949;949;949
+Smolarz;Marek;Naturfreunde Linz;A;;;;927;;;;;;;;;;927;927
+Ivana Raj;Lili;ind.;A;;;;;917;;;;;;;;;917;917
+Kete;Ivo;PD Ajdovščina;A;;;;31;;;879;;;;;;;910;455
+Giudici;Gabriele;ORIENTEERING TRIESTE ASD;A;;;;;;;;;;;891;;;891;891
+Kmetec;Barbara;Kamniški OK;A;1:16:14;39;381;;;;;;;509;;;381;890;445
+Pacher;Hannes;Sportunion Schöckl Graz;A;;;;;;;;;;888;;;;888;888
+Aliamovskii;Lev;MOK Pohorje ;A;1:09:22;34;551;;;;;;;314;;;551;865;432
+Andrejc;Miša;ind.;A;;;;;859;;;;;;;;;859;859
+Cesar;Jaka;ind.;A;;;;;838;;;;;;;;;838;838
+Nagy;Ivan;DROT;A;;;;;;;;;;;830;;;830;830
+Jevševar;Bojan;OK Brežice;A;;;;817;;;;;;;;;;817;817
+Sedej;Rok;OK Azimut;A;;;;;;;;;;;;800;;800;800
+Raj;Gregor;OK Slovenj Gradec;A;0:59:19;26;800;;;;;;;;;;800;800;800
+Rivetta;Andrea;Semiperdo Orienteering Maniago;A;;;;;;;;;;;799;;;799;799
+Petrovič;Dušan;OK Polaris;A;;;;;;;;770;;;;;;770;770
+Kreft;Tilen;ind.;A;;;;769;;;;;;;;;;769;769
+Žnidaršič;Urban;OK Polaris;A;;;;768;;;;;;;;;;768;768
+Žakelj;Borut;Taborniki;A;;;;;;;763;;;;;;;763;763
+Balažic;Petja;OK Slovenj Gradec;A;;;;;750;;;;;;;;;750;750
+Seljak;Jaka;OK Komenda;A;;;;;;;;;;;747;;;747;747
+Costamoling;Florina;Naturfreunde Linz;A;;;;744;;;;;;;;;;744;744
+Weindl;Florian;Naturfreunde Linz;A;;;;744;;;;;;;;;;744;744
+Zambiasi;Clizia;OK Slovenj Gradec;A;;;;;;;;;744;;-;;;744;744
+Kenda;Klemen;OK 46;A;;;;;;;733;;;;;;;733;733
+Malus;Ožbej;OK Komenda;A;;;;;;717;;;;;;;;717;717
+Jazwierski;Philipp;ind.;A;;;;710;;;;;;;;;;710;710
+Fink;Jörg;Heeressportverein Feldbach;A;;;;;;;;;;706;;;;706;706
+Andrejc;Grega;ind.;A;;;;;704;;;;;;;;;704;704
+Kilibarda;Aleksandar;Dobra Kapljica;A;;;;703;;;;;;;;;;703;703
+Cankar;Uroš;OK Azimut;A;;;;;;;;702;;;;;;702;702
+Asseg;Sophia;STOLV;A;1:03:35;28;695;;;;;;;;;;695;695;695
+Pogačar;Ana Pia;OK Komenda;A;;;;;;;;;678;;;;;678;678
+Trummer;Herfried;OC Fürstenfeld;A;1:04:34;30;670;;;;;;;-;;;670;670;670
+Šoster;Katka;OK Slovenj Gradec;A;;;;;660;;;;;;;;;660;660
+Sessi;Giorgia;ASDAŠZ GAJA Orienteering;A;;;;;;;;;456;;201;;;657;328
+van Buuren;Nadia;ASDAŠZ GAJA Orienteering;A;;;;;;;;;656;;;;;656;656
+Troisner;Walter;Heeressportverein Feldbach;A;;;;;;;;;;653;;;;653;653
+Sedej;David;OK Azimut;A;;;;;;;;;;;;648;;648;648
+van Buren;Nadia;ind.;A;;;;;;;;632;;;;;;632;632
+Lenart;Vidjan;ind.;A;;;;;630;;;;;;;;;630;630
+Raj;Nastja;OK Slovenj Gradec;A;;;;;601;;;;;;;;;601;601
+Greiner;Markus;Sportunion Sch ckl Graz;A;1:08:50;33;565;;;;;;;;;;565;565;565
+Kustec;Stanislav;MOK Pohorje;A;1:10:32;35;523;;;;;;;;;;523;523;523
+Pust;Toma;ind.;A;;;;;;;;;;484;;;;484;484
+Kurtanjek;Luka;OK Azimut;A;;;;;;;465;;;;;;;465;465
+Pascatti;Enrico;Punto K Orienteering ASD;A;;;;;;;;;460;;-100;;;460;460
+Albano;Alessia;Punto K Orienteering ASD;A;;;;;;;;;459;;-81;;;459;459
+Visinski Andrejc;Maja;ind.;A;;;;;422;;;;;;;;;422;422
+Raj;Lili Ivana;OK Slovenj Gradec;A;1:14:47;36;417;;;;;;;;;;417;417;417
+Zadravec;Tjaš;OK Rod Jezerski zmaj Velenje;A;1:15:02;37;411;;;;;;;;;;411;411;411
+Kailbauer;Eva;OC F rstenfeld;A;1:15:28;38;400;;;;;;;;;;400;400;400
+Prezelj;Rado;OK Azimut;A;;;;;;;397;;;;;;;397;397
+Mlakar;Tomaž;OK Azimut;A;;;;;;;390;;;;;;;390;390
+Eržen;Boris;OK Polaris;A;;;;;;;386;;;;;;;386;386
+Ferenc;Ale;OK Tivoli;A;1:16:40;40;371;;;;;;;;;;371;371;371
+Bratuša;Vid;ind.;A;;;;;;;;322;;;;;;322;322
+Pika Raj;Ema;ind.;A;;;;;257;;;;;;;;;257;257
+Kastelec;Nika;ind.;A;;;;;;-;;;189;;;;;189;189
+Cibati;Francesco;Punto K Orienteering ASD;A;;;;;;;;;149;;-;;;149;149
+Greiner Lschnigg;Irene;Sportunion Sch ckl Graz;A;1:27:48;41;95;;;;;;;;;;95;95;95
+Luttenberger;Hans;Heeressportverein Feldbach;A;1:27:59;42;91;;;;;;;;;;91;91;91
+Juričan;Ema;OK Varaždin;A;;;;;;;;;;85;;;;85;85
+Juričan;Vedran;OK Varaždin;A;;;;;;;;;;60;;;;60;60
+Ferle;Marjan;OK Tivoli;A;1:43:51;43;-302;;;;;;;;;;-302;0;0
+Vujanic;Filip;OK Japetic;A;mp;;;;;;;;;;;;-;0;0
+Brischnik;Charlotte;STOLV;A;mp;;;;;;;;;;;;-;0;0
+Uštar;Jure;OK Komenda;B;0:37:42;1;399;;;322;;334;;228;332;333;399;1720;344
+Bončina;Igor;OK Slovenske Konjice;B;0:51:57;13;281;;;339;;;272;253;298;323;281;1513;303
+Zupan;Gregor;OK Komenda;B;0:50:16;10;297;327;;;;;281;;;360;297;1265;316
+Hacin Kölner;Irena;OK Komenda;B;1:02:12;18;230;149;;;;259;246;;194;270;230;1199;240
+Kalan Uštar;Katja;OK Komenda;B;1:30:29;31;134;;;131;184;;180;185;191;310;134;1050;210
+Malus;Drejc;OK Komenda;B;;;;354;;;;339;354;;;;;1047;349
+Korelc;Andrej;OK Komenda;B;;;;188;;263;;180;11;;174;208;;1013;203
+Bratuša;Jurij;MOK Pohorje;B;0:38:22;2;391;;;;;267;;339;;;391;997;332
+Albrizio;Elisa;Punto K Orienteering ASD;B;;;;;;196;;;289;;293;180;;958;240
+Obid;Maja;OK Azimut;B;1:19:55;25;169;;;;236;252;;;;250;169;907;227
+Zupan;Romana;OK Komenda;B;1:25:31;28;150;-;;168;;149;191;215;;;150;873;175
+Zannier;Erik;Punto K Orienteering ASD;B;;;;;;214;;;202;;147;263;;826;206
+Škafar;Ema;MOK Pohorje;B;0:39:28;3;380;;;;;;;363;;;380;743;372
+Istenič;Maja;OK Azimut;B;1:27:28;30;141;;;163;202;157;;;;;141;663;166
+Piltaver;Jaka;OK Brežice;B;0:47:26;7;319;;;;;;;;311;;319;630;315
+Cufer;Darja;PD Ajdovščina;B;;;;200;;279;144;;;;;;;623;208
+Bizjak;Julija;OK Azimut;B;;;;;;;253;;;;336;;;589;294
+Škafar;Gregor;MOK Pohorje;B;0:50:51;12;288;;;;;;;299;;;288;587;294
+Cerin;Matej;OK Tivoli;B;;;;;;210;;;;310;;;;520;260
+Radovan;Dalibor;OK Polaris;B;;;;;;;;226;262;;;;;488;244
+Boncina;Abigael Vanessa;OK Komenda;B;1:05:11;20;216;;;;;;;256;;;216;472;236
+Jarc;Ajda;OK Komenda;B;;;;;;;;235;229;;;;;464;232
+Shcheglova;Evgenija;SpaceHub;B;;;;;;;;;217;;210;;;427;214
+Sedej;Vlado;OK Azimut;B;;;;;;220;;;;;;189;;409;204
+Boyadzhiev;Ivan;MOK Pohorje;B;1:17:45;24;175;;;;;;;209;;;175;384;192
+Allwinger;Tünde;MOK Pohorje;B;1:10:40;22;196;;;-;;;;181;;;196;377;188
+Malus;Ožbej;OK Komenda;B;;;;360;;;;;;;;;;360;360
+Kölner;Anže;OK Komenda;B;;;;357;;;;;;;;;;357;357
+Lerchegger;Helmut;Leibnitzer AC  Orienteering;B;0:42:34;4;356;;;;;;;;;;356;356;356
+Jarc;Andrej;OK Komenda;B;;;;;;;;351;;;;;;351;351
+Proske;Herwig;OC Fürstenfeld;B;;;;;;;;;;343;;;;343;343
+Jöbstl;Gerhard;OLC Graz;B;0:44:44;5;340;;;;;;;;;;340;340;340
+Obid;Neža;OK Azimut;B;;;;;;;339;;;;;;;339;339
+Eržen;Nea;OK Azimut;B;;;;;;;333;;;;;;;333;333
+Jarc;Martina;OK Komenda;B;;;;;;;;;333;;;;;333;333
+Borštnik;Aleš;OK Tivoli;B;;;;;;;;124;208;;;;;332;166
+Grmovšek;Andrej;MOK Pohorje;B;0:45:56;6;330;;;;;;;;;;330;330;330
+Jarc;Tina;ind.;B;;;;;;;;327;;;;;;327;327
+Gerhard;Jobstl;OLC Graz ;B;;;;;;;;;;325;;;;325;325
+Jarc;Val;OK Komenda;B;;;;;;;;;321;;;;;321;321
+Antonija Raj;Ida;ind.;B;;;;;315;;;;;;;;;315;315
+Škafar;Andraž;MOK Pohorje;B;;;;;;;;;;315;;;;315;315
+Dravetz;Walter;OLC Graz;B;0:49:36;8;306;;;;;;;;;;306;306;306
+Žakelj;Borut;Taborniki;B;;;;;;;;;304;;;;;304;304
+Vobic;Stašo;MOK Pohorje;B;0:49:52;9;302;;;;;;;;;;302;302;302
+Tratnik;Ožbej;OK Azimut;B;;;;;;;;;;;301;;;301;301
+Sedej;Rok;OK Azimut;B;;;;298;;;;;;;;;;298;298
+Sedej;Matej;OK Azimut;B;;;;295;;;;;;;;;;295;295
+Knafelj;Tajda;OK Azimut;B;;;;;;;294;;;;;;;294;294
+Glatz;Ewald;OLC Graz;B;0:50:38;11;292;;;;;;;;;;292;292;292
+Sedej;David;OK Azimut;B;;;;292;;;;;;;;;;292;292
+Ievstafiev;Oleksandr;ind.;B;;;;286;;;;;;;;;;286;286
+Ficur;Maurizio;OK Komenda;B;;;;283;;;;;;;;;;283;283
+Knavs;Urban;OK Komenda;B;;;;;;;;;;;;277;;277;277
+Zajec;Oskar;ind.;B;;;;;274;;;;;;;;;274;274
+Glatz;Sylvia;OLC Graz;B;0:53:09;14;273;;;;;;;;;;273;273;273
+Schinnerl;David;OLC Graz;B;;;;;;;;;;273;;;;273;273
+Ravnikar;Tadej;OK Polaris;B;;;;;;;;;268;;;;;268;268
+Tušar;Teja;OK Azimut;B;;;;;;;267;;;;;;;267;267
+Zadravec;Tjaž;OK Rod Jezerski zmaj Velenje;B;;;;;;;;;;;;266;;266;266
+Škarabot;Miha;OK Polaris;B;;;;266;;;;;;;;;;266;266
+Grmovšek;Tanja;MOK Pohorje;B;0:54:57;15;263;;;;;;;;;;263;263;263
+Dormann;Hannah;STOLV;B;0:55:05;16;259;;;;;;;;;;259;259;259
+Malus;Marta;OK Komenda;B;;;;-;;250;;;;;;;;250;250
+Bacnar Tušar;Aljoša;OK Azimut;B;;;;;;;248;;;;;;;248;248
+Hribar;Anica;OK Brežice;B;;;;247;;;;;;;;;;247;247
+Balažic;Petja;OK Slovenj Gradec;B;1:00:16;17;239;;;;;;;;;;239;239;239
+Fink;Carsten;Sportunion Schöckl Graz;B;;;;;;;;;;236;;;;236;236
+Škafar;Andra;MOK Pohorje;B;1:03:52;19;222;;;;;;;;;;222;222;222
+Tandl;Johann;Sportunion Schöckl Graz;B;;;;;;;;;;220;;;;220;220
+Kastelec;Nika;ind.;B;;;;;;;;218;;;;;;218;218
+Skočić;Oliver;OK Vihor;B;;;;;;;;;;;;217;;217;217
+Pavlica;Izidor;PD Ajdovščina;B;;;;211;;;;;;;;;;211;211
+Pavlica;Štefan;PD Ajdovščina;B;;;;208;;;;;;;;;;208;208
+Bratuša;Alenka;ind.;B;;;;;;;;206;;;;;;206;206
+Raj;Nastja;OK Slovenj Gradec;B;1:08:01;21;205;;;;;;;;;;205;205;205
+Boncina;Abigael;OK Komenda;B;;;;203;;;;;;;;;;203;203
+Vojnovic;Ana;OK Rod Jezerski zmaj Velenje;B;;;;;;;;;;;;201;;201;201
+Markovič;Inga;ind.;B;;;;;200;;;;;;;;;200;200
+Guček;Alenka;OK Azimut;B;;;;;;;;;;194;;;;194;194
+Tatarevic;Alena;ind.;B;;;;194;;;;;;;;;;194;194
+Kenda;Klemen;OK 46;B;;;;;;;;;;191;;;;191;191
+Sedej;Katarina;OK Azimut;B;;;;;;;;;;;;189;;189;189
+Obid;Anže;OK Azimut;B;1:13:13;23;187;;;;;;;;;;187;187;187
+Shcheglova;Evgenia;ind.;B;;;;;;;;174;;;;;;174;174
+Cerkvenik;Uroš;ind.;B;;;;;;;;;;;;172;;172;172
+Tušar;Tina;OK Azimut;B;;;;;;;169;;;;;;;169;169
+Sedej;Žiga;OK Azimut;B;;;;;;;;;;;;164;;164;164
+Tandl;Renate;Sportunion Schöckl Graz;B;;;;;;;;;;164;;;;164;164
+Ravnikar;Tine;ind.;B;;;;;;;;163;;;;;;163;163
+Melcher;Michael;OLKFV bobomap;B;1:21:22;26;163;;;;;;;;;;163;163;163
+Zavašnik;Nika;OK Komenda;B;;;;;;;;;;;162;;;162;162
+Specogna;Giuseppe;Friuli MTB  Orienteering ASD;B;;;;;;;;;159;;;;;159;159
+Nesitka;Doris;Sportunion Schöckl Graz;B;;;;;;;;;;158;;;;158;158
+Pavlič;Zdenko;aŠz  ssd gaja;B;;;;;;157;;;;;;;;157;157
+Hartinger;Sepp;Leibnitzer AC  Orienteering;B;1:23:41;27;156;;;;;;;;;;156;156;156
+Porenta;Nina;ind.;B;;;;152;;;;;;;;;;152;152
+Borštnik;Ale;OK Tivoli;B;1:26:45;29;145;;;;;;;;;;145;145;145
+German;Andrej;ind.;B;;;;;136;;;;;;;;;136;136
+Prezelj;Klavdija;OK Azimut;B;;;;;;;127;;;;;;;127;127
+Velkavrh;Maja;OK Komenda;B;;;;123;;;;;;;;;;123;123
+Mlakar Zajc;Vesna;OK Azimut;B;;;;;;;120;;;;;;;120;120
+Finder;Gaby;OLKFV bobomap;B;1:40:05;32;119;;;;;;;;;;119;119;119
+Vodovnik;Mirko;ind.;B;;;;;110;;;;;;;;;110;110
+Mezga;Tanja;OK Slovenj Gradec;B;2:01:39;33;96;;;;;;;;;;96;96;96
+Bajic;Radmila;ind.;B;;;;;;;;;;;;96;;96;96
+Bajic;Radomir;ind.;B;;;;;;;;;;;;93;;93;93
+Joler;Miroslav;ind.;B;;;;;;;;;;;;90;;90;90
+Rebernak;Eva;MOK Pohorje;B;mp;;;;;;;;;;;;-;0;0
+Flerin Drevenšek;Kris;Kamniški OK;C;0:21:24;1;114;;;;;69;;;;81;114;264;88
+Flerin Drevenšek;Kevin;Kamniški OK;C;0:23:16;4;103;;;;;71;;;;86;103;260;87
+Jarc;Neža;OK Komenda;C;;;;;;;;106;106;;;;;212;106
+Flerin Drevenšek;Tanaya;Kamniški OK;C;0:31:33;10;73;;;;;66;;;;68;73;207;69
+Nagy;Marja;DROT;C;;;;;;;;;;;52;109;;161;80
+Škafar;Ana;MOK Pohorje;C;0:32:56;11;69;;;;;;;77;;;69;146;73
+Simoncic;Rene;PD Ajdovščina;C;;;;;;86;28;;;;;;;114;57
+Prezelj;Mihej;OK Azimut;C;;;;;;;113;;;;;;;113;113
+Obid;Anze;OK Azimut;C;;;;;;;111;;;;;;;111;111
+Grmovšek;Tara;MOK Pohorje;C;0:22:20;2;109;;;;;;;;;;109;109;109
+Kerševan;Matic;PD Ajdovščina;C;;;;109;;;;;;;;;;109;109
+Mlakar;Špela;OK Azimut;C;;;;;;;107;;;;;;;107;107
+Bončina;Vianez;OK Slovenske Konjice;C;0:22:59;3;105;;;;;;;;;;105;105;105
+Bacnar Tušar;Nace;OK Azimut;C;;;;;;104;;;;;;;;104;104
+Kmetec;Tanja;Kamniški OK;C;;;;;;;;;;102;;;;102;102
+Kafol;Luka;ASDAŠZ GAJA Orienteering;C;;;;;;;;;;;102;;;102;102
+Luka Zajec;Bor;ind.;C;;;;;102;;;;;;;;;102;102
+Zupan;Lara;OK Komenda;C;;;;;;;;47;;;;54;;101;50
+Raj;Ida Antonija;OK Slovenj Gradec;C;0:23:39;5;100;;;;;;;;;;100;100;100
+Zajec;Oskar;OK Slovenj Gradec;C;0:23:58;6;98;;;;;;;;;;98;98;98
+Pavlica;Valentina;PD Ajdovščina;C;;;;65;;33;;;;;;;;98;49
+Kurtanjek;Lan;OK Azimut;C;;;;;;;93;;;;;;;93;93
+Kerševan;Matija;PD Ajdovščina;C;;;;91;;;;;;;;;;91;91
+Luttenberger;Marie Luise;Heeressportverein Feldbach;C;0:26:26;7;89;;;;;;;;;;89;89;89
+Prezelj;Timeja;OK Azimut;C;;;;;;;86;;;;;;;86;86
+Dormann;Karin;Leibnitzer AC  Orienteering;C;0:27:52;8;84;;;;;;;;;;84;84;84
+Asseg;Simone;Leibnitzer AC  Orienteering;C;0:28:28;9;81;;;;;;;;;;81;81;81
+Ugrin;Maja;OK Tivoli;C;;;;81;;;;;;;;;;81;81
+Radovan;Dalibor;OK Polaris;C;;;;78;;;;;;;;;;78;78
+Sedej;Žiga;OK Azimut;C;;;;73;;;;;;;;;;73;73
+Sedej;Katarina;OK Azimut;C;;;;72;;;;;;;;;;72;72
+Janšek Vodovnik;Gal;OK Slovenj Gradec;C;;;;;71;;;;;;;;;71;71
+Sedej;Vlado;OK Azimut;C;;;;69;;;;;;;;;;69;69
+Vrtnik;Oskar;OK Komenda;C;;;;;;69;;;;;;;;69;69
+Lapanja;Karla;OK Azimut;C;;;;;;;69;;;;;;;69;69
+Jazbar;Zana;OK Azimut;C;;;;;;;56;;;;;;;56;56
+Specogna;Giuseppe;Friuli MTB  Orienteering ASD;C;;;;56;;;;;;;;;;56;56
+Škarabot;Alenka;OK Polaris;C;0:40:31;12;56;;;;;;;;;;56;56;56
+Mlakar;Oliver;OK Azimut;C;;;;;;;54;;;;;;;54;54
+Pilger;Albert;OLC Graz;C;0:40:57;13;54;;;;;;;;;;54;54;54
+Bobnar;Jan;ind.;C;;;;;;;;46;;;;;;46;46
+Uštar;Lara;ind.;C;;;;;;;;;44;;;;;44;44
+Uštar;Kaja;ind.;C;;;;;;;;;43;;;;;43;43
+Frange;Družina;ind.;C;0:52:59;14;41;;;;;;;;;;41;41;41
+Šifrer;Ivona;OK Komenda;C;;;;;;;;;;;;37;;37;37
+Bizjak;Filip;OK Azimut;C;;;;;;;34;;;;;;;34;34
+Ogrič;Tim;OK Azimut;C;;;;;;;33;;;;;;;33;33
+Cigoj;Nina;PD Ajdovščina;C;;;;;;;31;;;;;;;31;31
+Ravnikar;Tine;OK Polaris;C;;;;;;;;;29;;;;;29;29
+Rojnik;Manca;OK Polaris;C;;;;;;;;;28;;;;;28;28
+Joler;Miroslav;ind.;C;;;;;;;;;;;;27;;27;27
+Bajic;Radomir;ind.;C;;;;;;;;;;;;26;;26;26
+Bajic;Radmila;ind.;C;;;;;;;;;;;;25;;25;25
+Milik;Oliver;OK Komenda;C;;;;;;;;;25;;;;;25;25
+Cigoj;Zarja;ind.;C;;;;;;;16;;;;;;;16;16
